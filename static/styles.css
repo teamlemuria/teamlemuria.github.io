@@ -148,3 +148,8 @@ th { font-size:.8rem; text-transform:uppercase; letter-spacing:.06em; color:var(
 .plant-row small { display:block; color:var(--muted); }
 .plant-row .badge { justify-self:start; }
 @media(max-width:760px) { .header-search { flex:1 1 100%; } .plant-row { grid-template-columns:minmax(0,1fr) auto; gap:5px 10px; } .plant-row > span:first-child { grid-column:1/-1; } .main-nav a { padding:7px 9px; } }
+/* Greenhouse stock status */
+.badge.greenhouse {
+    background: #eee5f7;
+    color: #65428a;
+}
